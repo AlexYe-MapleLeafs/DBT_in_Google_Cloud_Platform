@@ -1,0 +1,13 @@
+dbt_example_01:
+  outputs:
+    dev:
+      dataset: z_team_testing_interactive
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      location: US
+      method: oauth
+      priority: interactive
+      project: cidat-10040-int-445d
+      threads: 4
+      type: bigquery
+  target: dev

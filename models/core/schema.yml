@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: dbt_01_table
+    description: "A starter dbt model"
+    columns:
+      - name: oll_number
+        description: "The primary key for this table"
+        data_tests:
+          - not_null
+
+  - name: dbt_02_table
+    description: "A starter dbt model"
+    columns:
+      - name: oll_number
+        description: "The primary key for this table"
+        data_tests:
+          - not_null
